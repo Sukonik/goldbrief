@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-27T21:02:13+00:00",
+  "generated_at": "2026-11-28T19:54:06+00:00",
   "source": "Payout Lab",
   "source_url": "https://sukonik.github.io/payout-lab/data.json",
-  "payout_lab_updated": "2026-11-27T02:27:23.136Z",
+  "payout_lab_updated": "2026-11-28T02:15:27.927Z",
   "currency": "USD",
   "note": "Delayed snapshot of unofficial Yahoo Finance / Tiingo data via Payout Lab. Not a live feed; each ticker has its own refresh time.",
   "quotes": {
     "ADBE": {
-      "price": 217.71,
-      "updated": "2026-11-23T00:30:31.338Z",
+      "price": 232.83,
+      "updated": "2026-11-27T13:12:14.509Z",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "price": 246.82,
-      "updated": "2026-11-23T00:30:57.052Z",
+      "price": 244.43,
+      "updated": "2026-11-27T13:12:43.526Z",
       "source": "Yahoo Finance"
     },
     "ANT": {
-      "price": 88.91,
-      "updated": "2026-11-23T13:42:55.487Z",
+      "price": 91.88,
+      "updated": "2026-11-28T02:13:44.193Z",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
