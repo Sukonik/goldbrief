@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "browser_checks": "ran",
-  "checked_at": "2026-11-28T19:56:01+00:00",
+  "checked_at": "2026-11-29T20:24:44+00:00",
   "scope": "Structural + headless-browser checks (overflow at 320-1920px, JS errors, mobile drawer). Visual quality is not judged automatically.",
   "pages_checked": 16,
   "widths": [
