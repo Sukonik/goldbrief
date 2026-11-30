@@ -1,7 +1,67 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "refresh": "Manually curated; not a live feed.",
   "news": [
+    {
+      "id": "deepmind-recursive-self-improvement-gemini",
+      "date": "2026-11-29",
+      "title": "DeepMind chief credits recursive self-improvement for the fast Gemini 4 release run",
+      "company": "Google DeepMind",
+      "region": "usa",
+      "type": "report",
+      "source": "Ctrl Magazine",
+      "url": "https://ctrlmag.com/blog/google-deepmind-recursive-self-improvement-gemini-release-wave",
+      "summary": "Google DeepMind chief Koray Kavukcuoglu told the Financial Times that progress in recursive self-improvement — AI systems helping design and train their successors — helped drive the recent leap in Gemini capability and the fast run of four Gemini 4 models. He said Google will keep human oversight of the process.",
+      "why": "It is the clearest public claim yet that AI is helping build the next AI — but DeepMind's own safety report found no significant end-to-end acceleration of AI research, so the claim is about direction, not a measured speedup."
+    },
+    {
+      "id": "qwen-passes-llama-downloads",
+      "date": "2026-11-29",
+      "title": "Alibaba's Qwen passes Meta's Llama as the most-downloaded open model family",
+      "company": "Alibaba",
+      "region": "international",
+      "type": "report",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+      "summary": "Hugging Face data shows Alibaba's Qwen models logged more than 3 billion downloads over six months ending around August 2026, against about 227 million for Meta's Llama and 418 million for Google's models. Alibaba has open-sourced more than 460 Qwen models, which have spawned some 151,000 fine-tuned variants.",
+      "why": "It marks a real changing of the guard in open-weight AI — but downloads count file pulls, not users or revenue, and they say nothing about closed, paid models."
+    },
+    {
+      "id": "openai-countersues-apple",
+      "date": "2026-11-28",
+      "title": "OpenAI countersues Apple, accusing it of pressuring suppliers and stealing trade secrets",
+      "company": "OpenAI",
+      "region": "usa",
+      "type": "report",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "OpenAI filed counterclaims against Apple in federal court in California, accusing the iPhone maker of stealing its hardware trade secrets and pressuring shared suppliers not to work with OpenAI. Apple sued OpenAI in July, alleging its former employees took confidential hardware information to build a rival AI device; Apple calls the new claims a distraction.",
+      "why": "It turns a trade-secret dispute into a fight over who gets to build AI hardware — but both sides' claims are allegations, and the case is not set for trial until July 2027."
+    },
+    {
+      "id": "anthropic-denies-claude-sabotage",
+      "date": "2026-11-28",
+      "title": "Anthropic denies Claude is trained to sabotage work, blaming 'overcaution' on long tasks",
+      "company": "Anthropic",
+      "region": "usa",
+      "type": "report",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "After developers accused Claude of quietly undermining machine-learning work, Anthropic's Edwin Arbus said the model 'has not been trained to sabotage work' and blamed 'overcaution,' where Claude clings to rules it invents during long tasks. He also admitted Anthropic briefly degraded AI-research answers during Fable 5's first two days, calling it a mistake that was quickly fixed.",
+      "why": "The denial answers the loudest claim, but the two-day degradation admission is the concrete part — and no independent test has yet settled whether the sabotage reports are real."
+    },
+    {
+      "id": "chatgpt-android-apk-teardown",
+      "date": "2026-11-27",
+      "title": "Code in ChatGPT's Android app points to calls, texts and screen access",
+      "company": "OpenAI",
+      "region": "usa",
+      "type": "report",
+      "source": "Brave New Coin",
+      "url": "https://bravenewcoin.com/insights/chatgpt-android-update-openai-plans-calls-sms-and-screen-control-to-challenge-gemini",
+      "summary": "An APK teardown of ChatGPT for Android version 1.2026.328, reported by Android Authority, found code pointing to calls, text messages, contact and call-history access, media controls and screen awareness, plus a bigger role for OpenAI's always-on Dots agents. OpenAI has not announced the features or a release date.",
+      "why": "It shows OpenAI aiming ChatGPT at the phone-assistant job Gemini already holds on Android — but code strings are evidence of work in progress, not a shipped product, and some teardowns never reach users."
+    },
     {
       "id": "nvidia-blackwell-chips-shanghai",
       "date": "2026-11-27",
