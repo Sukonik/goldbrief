@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:22:48+00:00",
+  "generated_at": "2026-12-01T01:46:54+00:00",
   "source": "Payout Lab",
   "source_url": "https://sukonik.github.io/payout-lab/data.json",
-  "payout_lab_updated": "2026-11-29T12:43:16.207Z",
+  "payout_lab_updated": "2026-11-30T14:36:21.679Z",
   "currency": "USD",
   "note": "Delayed snapshot of unofficial Yahoo Finance / Tiingo data via Payout Lab. Not a live feed; each ticker has its own refresh time.",
   "quotes": {
@@ -37,8 +37,8 @@
       "source": "Yahoo Finance"
     },
     "NVDA": {
-      "price": 149.3,
-      "updated": "2026-11-26T02:29:27.052Z",
+      "price": 150.49,
+      "updated": "2026-11-30T01:40:13.109Z",
       "source": "Yahoo Finance"
     }
   },
