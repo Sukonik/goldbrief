@@ -1,7 +1,7 @@
 {
-  "result": "PASS",
+  "result": "FAIL",
   "browser_checks": "ran",
-  "checked_at": "2026-12-01T01:48:43+00:00",
+  "checked_at": "2026-12-03T15:00:40+00:00",
   "scope": "Structural + headless-browser checks (overflow at 320-1920px, JS errors, mobile drawer). Visual quality is not judged automatically.",
   "pages_checked": 16,
   "widths": [
@@ -16,8 +16,23 @@
     1440,
     1920
   ],
-  "findings": [],
-  "new_regressions": 0,
+  "findings": [
+    {
+      "check": "horizontal-overflow",
+      "page": "index@320",
+      "detail": "{\"scrollWidth\":362,\"clientWidth\":320,\"offenders\":[\"time.article-row__date\",\"div.\",\"h3.article-row__title\",\"a.text-link\"]}",
+      "priority": "P2",
+      "new_regression": true
+    },
+    {
+      "check": "horizontal-overflow",
+      "page": "news@320",
+      "detail": "{\"scrollWidth\":362,\"clientWidth\":320,\"offenders\":[\"time.article-row__date\",\"div.\",\"h3.article-row__title\",\"a.text-link\"]}",
+      "priority": "P2",
+      "new_regression": true
+    }
+  ],
+  "new_regressions": 2,
   "human_review_required": true,
   "human_review_note": "Any visual or editorial change proposed by these results must be reviewed by a person and shipped through a pull request."
 }
