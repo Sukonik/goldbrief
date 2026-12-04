@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T14:58:43+00:00",
+  "generated_at": "2026-12-04T20:40:22+00:00",
   "source": "Payout Lab",
   "source_url": "https://sukonik.github.io/payout-lab/data.json",
-  "payout_lab_updated": "2026-12-03T13:55:46.635Z",
+  "payout_lab_updated": "2026-12-04T19:57:29.751Z",
   "currency": "USD",
   "note": "Delayed snapshot of unofficial Yahoo Finance / Tiingo data via Payout Lab. Not a live feed; each ticker has its own refresh time.",
   "quotes": {
