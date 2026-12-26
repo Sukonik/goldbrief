@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-25T18:38:29+00:00",
+  "generated_at": "2026-12-26T17:36:32+00:00",
   "source": "Payout Lab",
   "source_url": "https://sukonik.github.io/payout-lab/data.json",
-  "payout_lab_updated": "2026-12-25T17:59:36.796Z",
+  "payout_lab_updated": "2026-12-26T17:01:26.229Z",
   "currency": "USD",
   "note": "Delayed snapshot of unofficial Yahoo Finance / Tiingo data via Payout Lab. Not a live feed; each ticker has its own refresh time.",
   "quotes": {
     "ADBE": {
-      "price": 205.89,
-      "updated": "2026-12-23T10:58:49.793Z",
+      "price": 209.3,
+      "updated": "2026-12-26T17:00:37.254Z",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "price": 272.83,
-      "updated": "2026-12-23T10:59:21.704Z",
+      "price": 274.21,
+      "updated": "2026-12-26T17:01:15.115Z",
       "source": "Yahoo Finance"
     },
     "ANT": {
@@ -22,18 +22,18 @@
       "source": "Yahoo Finance"
     },
     "GOOGL": {
-      "price": 289.92,
-      "updated": "2026-12-22T23:59:45.356Z",
+      "price": 292.91,
+      "updated": "2026-12-26T16:59:59.373Z",
       "source": "Yahoo Finance"
     },
     "META": {
-      "price": 732.04,
-      "updated": "2026-12-22T23:59:45.694Z",
+      "price": 736.89,
+      "updated": "2026-12-26T16:59:59.769Z",
       "source": "Yahoo Finance"
     },
     "MSFT": {
-      "price": 458.91,
-      "updated": "2026-12-22T23:59:44.635Z",
+      "price": 466.63,
+      "updated": "2026-12-26T16:59:58.530Z",
       "source": "Yahoo Finance"
     },
     "NVDA": {
